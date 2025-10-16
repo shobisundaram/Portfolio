@@ -1,0 +1,19 @@
+<section id="projects" class="projects">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-grid">
+      <div *ngFor="let project of projects" class="project-card">
+        <h3>{{ project.name }}</h3>
+        <p class="role">{{ project.role }} | {{ project.period }}</p>
+        <p>{{ project.description }}</p>
+
+        <ul class="tech-list">
+          <li *ngFor="let t of project.tech">{{ t }}</li>
+        </ul>
+
+        <a [href]="project.url" target="_blank" class="default-btn">View Project</a>
+      </div>
+    </div>
+  </div>
+</section>

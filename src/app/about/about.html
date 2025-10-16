@@ -1,0 +1,48 @@
+<section id="about" class="about">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-layout">
+      <div class="bio">
+        <h3>Hi, I'm <span class="highlight">Shobana S</span></h3>
+        <p>
+          A passionate <strong>MEAN Stack Developer</strong> with {{ experienceYears }} years of experience
+          building scalable and user-centric web applications.
+        </p>
+
+        <p>
+          I specialize in crafting dynamic, responsive, and high-performance applications using 
+          <strong>MongoDB, Express.js, Angular, and Node.js</strong>. My experience includes
+          end-to-end development — from designing RESTful APIs to optimizing front-end performance.
+        </p>
+
+        <p>
+          I’ve contributed to production-grade projects like
+          <strong>AprilAI</strong> (AI-powered automation platform),
+          <strong>Rebustar</strong> (Uber-like ride-hailing app),
+          and <strong>Rhythmon</strong> (music platform with real-time chat and streaming).
+        </p>
+
+        <p>
+          I’m currently working on integrating AI and automation workflows into MEAN stack applications,
+          exploring how Angular + Node.js can power modern intelligent web platforms.
+        </p>
+      </div>
+
+      <div class="skills">
+        <h3>Core Technologies</h3>
+        <ul>
+          <li *ngFor="let s of stack">{{ s }}</li>
+        </ul>
+
+        <h3>Soft Skills</h3>
+        <ul>
+          <li>Team Collaboration (Agile / Scrum)</li>
+          <li>Problem Solving & Debugging</li>
+          <li>Clean Code & Maintainability</li>
+          <li>Fast Learning & Adaptability</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

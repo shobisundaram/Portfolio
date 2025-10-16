@@ -1,0 +1,57 @@
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-grid">
+      <div class="info">
+        <p>
+          I’m always open to discussing new opportunities, collaborations, or freelance work. Let’s connect
+          and build something meaningful together!
+        </p>
+
+        <ul>
+          <li><strong>Name:</strong> {{ contact.name }}</li>
+          <li><strong>Phone: </strong> <a href="tel:+918754717070" class="link">{{ contact.phone }}</a></li>
+          <li><strong>Email: </strong> <a href="mailto:{{ contact.email }}" class="link">{{ contact.email }}</a></li>
+          <li><strong>Location:</strong> {{ contact.location }}</li>
+        </ul>
+
+        <div class="social">
+          <a [href]="contact.github" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a [href]="contact.linkedin" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+
+      <!-- <form class="form" (submit)="$event.preventDefault()">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form> -->
+        <form class="form" #contactForm="ngForm"  (submit)="sendEmail($event, contactForm)">
+        <input
+          type="text"
+          name="name"
+          placeholder="Your Name"
+          [(ngModel)]="formData.name"
+          required
+        />
+        <input
+          type="email"
+          name="email"
+          placeholder="Your Email"
+          [(ngModel)]="formData.email"
+          required
+        />
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Your Message"
+          [(ngModel)]="formData.message"
+          required
+        ></textarea>
+        <button type="submit" class="default-btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
